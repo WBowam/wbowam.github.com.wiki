@@ -21,3 +21,5 @@ none            5.0M     0  5.0M   0% /run/lock
 none            2.9G   21M  2.9G   1% /run/shm
 none            100M   32K  100M   1% /run/user
 ```
+
+#### `man`命令比`help`更可阅读
