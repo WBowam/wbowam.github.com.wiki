@@ -7,7 +7,7 @@ Category: IT
 ```
 ls -hl
 -h, --human-readable
-              with -l, print sizes in human readable format (e.g., 1K 234M 2G)
+    with -l, print sizes in human readable format (e.g., 1K 234M 2G)
 ```
 
 ```
