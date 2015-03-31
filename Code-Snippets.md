@@ -37,3 +37,13 @@ f = open("test.txt")
 for i, l in enumerate(f):
     print i
 ```
+
+#### python 脚本基本结构
+```
+import sys
+
+source_file = sys.argv[1]
+
+if __name__ == "__main__":
+     my_func(source_file)
+```
