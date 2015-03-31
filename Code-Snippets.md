@@ -47,3 +47,9 @@ source_file = sys.argv[1]
 if __name__ == "__main__":
      my_func(source_file)
 ```
+
+#### python file
+```
+f = open(file, "a") ## a meaning append
+f = open(file, "w") ## w meaning write
+```
