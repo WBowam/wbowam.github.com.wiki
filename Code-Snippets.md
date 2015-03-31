@@ -30,3 +30,10 @@ import logging
 logging.basicConfig(filename = os.path.join(os.getcwd(), 'log.txt'), level = logging.DEBUG)  
 logging.debug('this is a message')  
 ```
+
+#### python get line num
+```
+f = open("test.txt")
+for i, l in enumerate(f):
+    print i
+```
