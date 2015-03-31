@@ -1,12 +1,12 @@
 Date: 2015-03-31    
-Title:　Linux合并文件
-Tags: Linux, Python
-Category: IT
+Title:　Linux合并文件    
+Tags: Linux, Python    
+Category: IT     
 
 #### 闲聊
-我爬一个网站数据时发现，需要４个小时．
-汗！不能接受！我要并发！！！
-于是我需要把抓回来的文件合并在一起
+我爬一个网站数据时发现，需要４个小时．     
+汗！不能接受！我要并发！！！     
+于是我需要把抓回来的文件合并在一起     
 
 ***
 
