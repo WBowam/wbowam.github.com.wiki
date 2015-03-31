@@ -23,3 +23,10 @@ none            100M   32K  100M   1% /run/user
 ```
 
 #### `man`命令比`help`更可阅读
+
+#### python logging
+```
+import logging  
+logging.basicConfig(filename = os.path.join(os.getcwd(), 'log.txt'), level = logging.DEBUG)  
+logging.debug('this is a message')  
+```
