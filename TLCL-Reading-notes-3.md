@@ -206,8 +206,8 @@ $ ls /bin /usr/bin | sort | uniq | wc -l
 `$ head -n 5 ls-output.txt`
 `$ tail -n 5 ls-output.txt`
 管道线中
-`$ ls /usr/bin | tail -n 5`
-实时的浏览文件
-`tail -f /var/log/messages`
-或
-`tailf /var/log/messages`
+`$ ls /usr/bin | tail -n 5`     
+实时的浏览文件    
+`tail -f /var/log/messages`    
+或     
+`tailf /var/log/messages`     
