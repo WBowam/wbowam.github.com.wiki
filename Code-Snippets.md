@@ -53,3 +53,11 @@ if __name__ == "__main__":
 f = open(file, "a") ## a meaning append
 f = open(file, "w") ## w meaning write
 ```
+
+#### python 正则
+```
+import re
+pattern = re.compile("[a-zA-Z]")
+result = pattern.search("adsfuhefdfkj435")
+print result.group()
+```
