@@ -68,5 +68,9 @@ import urllib
 urllib.urlretrieve(audio_url, "name.mp3")
 ```
 
-#### shell count files in dir
+#### shell: count files in dir
 `ls -1 | wc -l`
+
+
+#### shell: size of dir
+`du -hl dir/`
