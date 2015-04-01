@@ -1,4 +1,4 @@
-Date: 20150401    
+Date: 2015-04-01    
 Title: 为什么喜欢Linux    
 Tags: Linux, TLCL    
 Category: Life    
