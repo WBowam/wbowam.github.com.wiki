@@ -61,3 +61,9 @@ pattern = re.compile("[a-zA-Z]")
 result = pattern.search("adsfuhefdfkj435")
 print result.group()
 ```
+
+#### python 下载静态文件，如,mp3
+```
+import urllib
+urllib.urlretrieve(audio_url, "name.mp3")
+```
