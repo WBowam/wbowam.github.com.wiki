@@ -1,7 +1,7 @@
 Date: 2015-03-30   
-Title: TLCL 看书笔记(3)
-Tags: TLCL
-Category: IT
+Title: TLCL 看书笔记(3)     
+Tags: TLCL   
+Category: IT    
 
 ### 笔记开始
 >命令行最酷的特性。它叫做 I/O 重定向
