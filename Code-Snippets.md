@@ -67,3 +67,6 @@ print result.group()
 import urllib
 urllib.urlretrieve(audio_url, "name.mp3")
 ```
+
+#### shell count files in dir
+`ls -1 | wc -l`
