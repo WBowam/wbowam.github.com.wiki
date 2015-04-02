@@ -117,3 +117,7 @@ empty a tale
 ```
 TRUNCATE table_name;
 ```
+Get length of data of column
+```
+SELECT char_length(meaning) FROM enname.name where name="zoe";
+```
