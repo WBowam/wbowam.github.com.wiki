@@ -149,3 +149,7 @@ count with condition
 select count(*) from old_name where meaning = '';
 select count(*) from old_name where meaning is not null;
 ```
+join
+```
+select * from name as n RIGHT JOIN old_name ON (old_name.name=n.name) into outfile "combined1.csv" fields terminated by '\t' lines terminated by '\r\n';
+```
