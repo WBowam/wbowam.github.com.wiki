@@ -140,3 +140,7 @@ Adding ID (auto increment, primary key) after table exist?
 ```
 ALTER TABLE name add column Id INT NOT NULL AUTO_INCREMENT FIRST, ADD primary KEY Id(Id);
 ```
+delete duplicate rows in mysql
+```
+DELETE n1 FROM name n1, name n2 WHERE n1.id > n2.id AND n1.name = n2.name;
+```
