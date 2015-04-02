@@ -93,6 +93,11 @@ OPTIONALLY ENCLOSED BY '"'
 ESCAPED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 LINES;
+# 如
+LOAD DATA INFILE "haici-two-all.csv" 
+INTO TABLE enname.name 
+COLUMNS TERMINATED BY "\t" 
+(meaning, name, zh_name, sex, pronunciation, source);
 ```
 display history of queries
 ```
