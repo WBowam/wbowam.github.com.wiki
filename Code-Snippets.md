@@ -122,7 +122,7 @@ Get length of data of column
 SELECT char_length(meaning) FROM enname.name where name="zoe";
 ```
 Ubuntu中配置Mysql编码
-```
+
 mysql的配置文件`/etc/mysql/my.cnf`中对应位置加入：
 ```
 [client]                            
