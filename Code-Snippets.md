@@ -79,10 +79,12 @@ urllib.urlretrieve(audio_url, "name.mp3")
 `easy_install -U pip`
 
 #### mysql
+change character
 ```
 ALTER DATABASE databasename CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 ALTER TABLE tablename CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 ```
+load data from file
 ```
 LOAD DATA INFILE "/home/paul/clientdata.csv"
 INTO TABLE CSVImport
@@ -91,4 +93,8 @@ OPTIONALLY ENCLOSED BY '"'
 ESCAPED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 LINES;
+```
+display history of queries
+```
+cat ~/.mysql_history
 ```
