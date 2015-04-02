@@ -83,3 +83,12 @@ urllib.urlretrieve(audio_url, "name.mp3")
 ALTER DATABASE databasename CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 ALTER TABLE tablename CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 ```
+```
+LOAD DATA INFILE "/home/paul/clientdata.csv"
+INTO TABLE CSVImport
+COLUMNS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+ESCAPED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 LINES;
+```
