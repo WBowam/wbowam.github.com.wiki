@@ -74,3 +74,6 @@ urllib.urlretrieve(audio_url, "name.mp3")
 
 #### shell: size of dir
 `du -hl dir/`
+
+#### 升级pip
+`easy_install -U pip`
