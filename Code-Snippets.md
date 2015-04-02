@@ -109,3 +109,7 @@ SHOW FULL COLUMNS FROM enname.name;
 或
 DESCRIBE table_name;
 ```
+Counting rows
+```
+SELECT COUNT(*) FROM enname.name;
+```
