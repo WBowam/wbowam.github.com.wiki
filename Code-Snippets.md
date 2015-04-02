@@ -98,3 +98,6 @@ display history of queries
 ```
 cat ~/.mysql_history
 ```
+```
+SHOW FULL COLUMNS FROM enname.name;
+```
