@@ -121,3 +121,18 @@ Get length of data of column
 ```
 SELECT char_length(meaning) FROM enname.name where name="zoe";
 ```
+Ubuntu中配置Mysql编码
+```
+mysql的配置文件`/etc/mysql/my.cnf`中对应位置加入：
+```
+[client]                            
+default-character-set = utf8
+
+[mysql]
+default-character-set=utf8
+
+[mysqld]
+collation-server = utf8_unicode_ci 
+init-connect='SET NAMES utf8'      
+character-set-server = utf8
+```
