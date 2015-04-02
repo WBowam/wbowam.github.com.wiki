@@ -98,6 +98,9 @@ display history of queries
 ```
 cat ~/.mysql_history
 ```
+Show Full Column Details of a Table
 ```
 SHOW FULL COLUMNS FROM enname.name;
+或
+DESCRIBE table_name;
 ```
