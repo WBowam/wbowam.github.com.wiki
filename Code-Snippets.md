@@ -144,3 +144,8 @@ delete duplicate rows in mysql
 ```
 DELETE n1 FROM name n1, name n2 WHERE n1.id > n2.id AND n1.name = n2.name;
 ```
+count with condition
+```
+select count(*) from old_name where meaning = '';
+select count(*) from old_name where meaning is not null;
+```
