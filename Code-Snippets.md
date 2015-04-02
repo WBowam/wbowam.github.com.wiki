@@ -113,3 +113,7 @@ Counting rows
 ```
 SELECT COUNT(*) FROM enname.name;
 ```
+empty a tale
+```
+TRUNCATE table_name;
+```
