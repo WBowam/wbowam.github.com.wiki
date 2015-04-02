@@ -136,7 +136,7 @@ collation-server = utf8_unicode_ci
 init-connect='SET NAMES utf8'      
 character-set-server = utf8
 ```
-add primary key ID into existing table;
+Adding ID (auto increment, primary key) after table exist?
 ```
 ALTER TABLE name add column Id INT NOT NULL AUTO_INCREMENT FIRST, ADD primary KEY Id(Id);
 ```
