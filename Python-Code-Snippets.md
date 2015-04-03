@@ -49,3 +49,9 @@ urllib.urlretrieve(audio_url, "name.mp3")
 
 #### 升级pip
 `easy_install -U pip`    
+
+#### dir()
+* built-in function;    
+* return  a list of valid attributes for an object;
+* default: global objects
+
