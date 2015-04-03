@@ -46,3 +46,6 @@ print result.group()
 import urllib
 urllib.urlretrieve(audio_url, "name.mp3")
 ```
+
+#### 升级pip
+`easy_install -U pip`    
