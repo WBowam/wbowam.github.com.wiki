@@ -1,5 +1,5 @@
 Date: 2015-03-30  
-Title: 代码片段  
+Title: Python 代码片段  
 Tags: Snippets, Python   
 Category: IT  
 
