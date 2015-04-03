@@ -153,3 +153,8 @@ join
 ```
 select * from name as n RIGHT JOIN old_name ON (old_name.name=n.name) into outfile "combined1.csv" fields terminated by '\t' lines terminated by '\r\n';
 ```
+copy an existing table
+```
+CREATE TABLE newtable LIKE oldtable;
+INSERT newtable SELECT * FROM oldtable; # if necessary
+```
