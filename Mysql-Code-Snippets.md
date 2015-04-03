@@ -1,6 +1,6 @@
 Date: 2015-03-30     
 Title: Mysql 代码片段   
-Tags: Linux,Mysql   
+Tags: Mysql, Snippets   
 Category: IT   
 
 #### mysql
