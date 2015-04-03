@@ -83,3 +83,13 @@ select * from name as n RIGHT JOIN old_name ON (old_name.name=n.name) into outfi
 CREATE TABLE newtable LIKE oldtable;
 INSERT newtable SELECT * FROM oldtable; # if necessary
 ```
+**LOAD DATA INFILE does not work**
+```
+Just change the owner of a file.
+
+1) Check permissions of the file with this command:  ls -lhrt <filename>
+
+2) Then change ownership:  chown mysql.mysql <filename>
+
+3) Now try LOAD DATA INFILE command. It will work.
+```
