@@ -93,3 +93,8 @@ Just change the owner of a file.
 
 3) Now try LOAD DATA INFILE command. It will work.
 ```
+
+** Displaying Query Results Vertically**
+```
+select * from name limit 10,1\G;
+```
