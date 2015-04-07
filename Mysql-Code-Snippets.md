@@ -98,3 +98,10 @@ Just change the owner of a file.
 ```
 select * from name limit 10,1\G;
 ```
+
+**drop table with foreign Key**  
+```
+SET foreign_key_checks = 0;
+drop table ...
+SET foreign_key_checks = 1;
+```
