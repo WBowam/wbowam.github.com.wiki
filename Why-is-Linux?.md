@@ -1,5 +1,5 @@
 Date: 2015-04-01    
-Title: 为什么喜欢Linux    
+Title: 为什么喜欢Liniux 2   
 Tags: Linux, TLCL    
 Category: Life    
 
@@ -31,4 +31,5 @@ Windows 就像一个游戏机。你去商店,买了一个包装在盒子里面�
 
 
 当然,选择哪一个玩具,是你的事情,那么你觉得哪个玩具更令人满意呢?
+
 
