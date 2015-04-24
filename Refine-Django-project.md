@@ -116,8 +116,8 @@ TEMPLATE_DIRS = (
 1. 利用好模板的with标签：  
 模板中多次使用的变量，要用with标签，把它看成变量的缓存行为吧。
 2. django-debug-toolbar可以找到query的来源, 并且找到:
-* 重复的query
-* 产生大量query的ORM语句
-* 慢query
+  * 重复的query
+  * 产生大量query的ORM语句
+  * 慢query
 
 你对哪些页面载入较慢应该有个大致的了解, 所以你只需要使用django-debug-toolbar打开这些页面, 查看是哪些query拖慢了整体速度.
