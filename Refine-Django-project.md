@@ -61,28 +61,6 @@ entry.blog_id
 
 * 使用django.utils.functional.cached_property修饰器, 将query结果cache在内存中
 
-##### 9.query提速
-获取一个大的query结果同样也会影响速度, 因此我们首先需要:
-
-* 确保index起到了加速query的作用
-
-* 理解在部署服务器中index的作用, 分析理解数据库中真正发生了什么
-
-* 查看ORM生成的raw SQL语句
-
-* 开启数据库的 slow query logging功能, 并查看慢query发生的频率
-
-* 使用django-debug-toolbar找到慢query
-
-然后我们便可以:
-
-* 重写代码, 使query获得更小的片段
-
-* 重写代码, 使query更好的利用index
-
-* 使用raw SQL语句代替ORM生成的慢SQL语句
-
-
 ### 数据库优化
 1. 索引，搜索频率高的字段加上索引   
 2. 使用适当字段类型，如本来varchar就搞定的字段，就别要text类型
@@ -94,13 +72,21 @@ entry.blog_id
 2. 重要的是, 你需要确定哪些需要cache, 哪些不需要cache. 你需要考虑, 哪些view/template包含的query最多? 哪些URL被浏览的最多? 被cache的页面何时需要失效处理?
 
 ### 压缩HTML, CSS和JavaScript等静态文件
-当浏览器呈现网页时, 必须载入HTML, CSS, JavaScript和图片. 所有这些文件都会消耗用户的带宽, 使浏览速度下降. 虽然Django自带了GZipMiddleware和{% spaceless %} template tag, 还有WSGI的 middleware都能帮助我们减小这些文件. 但使用以上方法都会增加Django自身的系统资源占有量, 可能会导致瓶颈. 最好的方式则是将这一操作交给Apache或Nginx这些web server, 比如利用PageSpeed Module.
+虽然Django自带了GZipMiddleware和{% spaceless %} template tag, 还有WSGI的 middleware都能帮助我们减小这些文件.
+
+但使用以上方法都会增加Django自身的系统资源占有量, 可能会导致瓶颈. 最好的方式则是将这一操作交给Apache或Nginx这些web server, 比如利用PageSpeed Module.
 
 当然django的第三方package来压缩和最小化CSS和JavaScript文件也是可行的, 常见的插件有django-pipeline, django-compressor, django-htmlmin等.
-### 使用Upstream caching或CDN
-使用Varnish等upstream caching也能加快系统的载入速度. 当然我们还可以AWS等云服务部署自己的CDN, 为全球的用户提供快速的图片, 视频, CSS文件和JavaScript的载入.
+
+### 使用Upstream caching
+使用Varnish等upstream caching也能加快系统的载入速度.
+
+### 使用CDN
+部署自己的CDN, 为全球的用户提供快速的图片, 视频, CSS文件,javaScript等静态文件的载入.
+
+
 ### 适当的配置便于迁移
-1. 在配置中使用相对路径能够确保你的Django项目在部署过程中能够轻松的来回迁移。   
+##### 1. 在配置中使用相对路径能够确保你的Django项目在部署过程中能够轻松的来回迁移。   
 ```
 import os
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -109,7 +95,7 @@ TEMPLATE_DIRS = (
     BASE_DIR + '/templates',
 )
 ```
-2. 使用{%url%}标签  
+##### 2. 使用{%url%}标签  
 ### 使用独立的媒体服务器
 通过一台独立的服务器来处理静态文件，性能将得到有效的提升
 ### 其他
