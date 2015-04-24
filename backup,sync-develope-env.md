@@ -9,7 +9,7 @@ Vagrant是VirtualBox或其他虚拟机的一个wrapper, 它可以让你使用一
 
 Vagrant的优势是, 其创建的VM可以通过scripts, Salt, Ansible, Chef或Puppet管理, 使得我们可以在不同的环境中设置相同的开发环境.
 
-劣势，会让本地主机很慢
+传统虚拟机的劣势：会让本地主机很慢
 ### Docker
 优势，革命性的解决了虚拟机问题
 劣势，太新，很多创业团队不敢用．（大公司值得大把大把的砸钱哈）
