@@ -1,3 +1,8 @@
+Date: 2015-04-24  
+Title: 开发环境的备份，同步   
+Tags: 运维  
+Catogery: IT  
+
 ## 大环境
 ### Vagrant
 Vagrant是VirtualBox或其他虚拟机的一个wrapper, 它可以让你使用一个命令行就配置好你想要的VM(虚拟机). 通过Vagrant创建的VM可以使用命令行访问和控制, 免去了GUI的繁琐.
