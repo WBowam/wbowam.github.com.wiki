@@ -44,7 +44,7 @@ entry.blog_id
 >>> entry.authors.all()   # 第一次all函数会查询数据库
 >>> entry.authors.all()   # 第二次all函数还会查询数据库
 ```
-##### 4.  单一动作（如：同一个页面）需要多次连接数据库时，最好一次性取出所有需要的数据，减少连接数据库次数。此类需求推荐使用QuerySet.select_related() 和 prefetch_related()    
+##### 4. 单一动作（如：同一个页面）需要多次连接数据库时，最好一次性取出所有需要的数据，减少连接数据库次数。此类需求推荐使用QuerySet.select_related() 和 prefetch_related()    
 
 ##### 5. 相反，别取出你不需要的东西，模版templates里往往只需要实体的某几个字段而不是全部，这时QuerySet.values() 和 values_list()，对你有用，它们只取你需要的字段，返回字典dict和列表list类型的东西，在模版里够用即可，这可减少内存损耗，提高性能。    
 
@@ -64,7 +64,7 @@ entry.blog_id
 ### 数据库优化
 1. 索引，搜索频率高的字段加上索引   
 2. 使用适当字段类型，如本来varchar就搞定的字段，就别要text类型
-3.  不属于数据库的文件不要放数据库
+3. 不属于数据库的文件不要放数据库
 有两种数据不应该储存在数据库中, 一个是log信息, 另一个则是经常变化的数据. log信息在开发时看似没有什么影响, 但在正式服务器上运行时, 可能会拖慢数据库, 因此我们建议使用Splunk, Loggly这样的第三方服务或使用NoSQL数据库保存这些数据. 经常变换的数据比如django.contrib.sessions, django.contrib.messages等应尽量保存到Memcached, Redis, Riak或其他NoSQL数据库中.
 
 ### 使用Memcached或Redis进行Query Cache
