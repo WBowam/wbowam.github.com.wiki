@@ -1,7 +1,7 @@
 Date: 2015-04-24  
 Title: 开发环境的备份，同步   
 Tags: 运维  
-Catogery: IT  
+Category: IT  
 
 ## 大环境
 ### Vagrant
