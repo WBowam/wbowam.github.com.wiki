@@ -1,5 +1,5 @@
 Date: 2015-04-01    
-Title: 为什么喜欢Liniux 2   
+Title: 为什么喜欢Liniux   
 Tags: Linux, TLCL    
 Category: Life    
 
