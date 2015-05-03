@@ -139,13 +139,31 @@ django框架工作一般流程如下：
  
  4. 爬取网页时遇到死链该怎么处理？
  5. 按熟悉程度写出你接触过的关系型数据库和 nosql。
+ 答：关系型数据库：mysql，nosql:mongodb
  6. 你使用 linux 的频率有多高（桌面环境？开发环境？还是只是玩儿玩儿）
+ 答：最近两年一直在用ubuntu．包括：平时使用14.04桌面版，写代码都在14.04　vps上，写博客及跑爬虫一般在vps docker里．
  7. vim 使用：假设在一个文本中有 500 行文字，如果想把第200-300行中的 aaaa 替换成 bbbb 该怎么操作？
+ 答：`:200,300s/aaaa/bbbb/g`   
  8. 在 vim 中如何查看一个单词在文本中出现的次数？
  
  9. 你所熟悉的版本控制工具是什么？
+ 答：git
  10. 描述一下你说理解的版本控制中的分支的概念。
+ 答：![git branch](http://www.bootcss.com/p/git-guide/img/branches.png)
+ 分支用于将不同的开发绝缘开来．使用如下：
+ * 从主分支分离出开发分支;
+ * 在开发分支上进行开发;
+ * 将开发好的代码合并到主分支．
+经典的分支管理策略由Vincent Driessen提出，图示如下：　　
+ ![经典的分支结构](http://nvie.com/img/git-model@2x.png)
  11. 描述一下 pull request 开发流程。
+```
+git checkout master #切换到主分支
+git pull origin master #更新本地代码
+git checkout -b feature-share-download #新建并切换到功能分支
+.... #开发
+ 
+```
  12. 描述一下你自己是如果组织一个项目的代码的。
  13. 说出你在 python 开发中常用的工具。
  
