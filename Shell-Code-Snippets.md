@@ -31,3 +31,6 @@ none            100M   32K  100M   1% /run/user
 
 #### shell: size of dir
 `du -hl dir/`
+
+#### Automatically Create Recursive Directory
+`mkdir -p notexist`
