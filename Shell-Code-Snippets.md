@@ -33,4 +33,4 @@ none            100M   32K  100M   1% /run/user
 `du -hl dir/`
 
 #### Automatically Create Recursive Directory
-`mkdir -p notexist`
+`mkdir -p exist/notexist`
