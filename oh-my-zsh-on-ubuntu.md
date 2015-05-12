@@ -10,7 +10,7 @@ $ sudo apt-get install zsh
 $ wget https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O - | sh
 
 # 改主题
-# 在.tmux.conf 文件中改`ZSH_THEME`即可，如下
+# 在.zshrc 文件中改`ZSH_THEME`即可，如下
 ZSH_THEME="cloud"
 # [主题列表](https://github.com/robbyrussell/oh-my-zsh/wiki/themes)
 ```
