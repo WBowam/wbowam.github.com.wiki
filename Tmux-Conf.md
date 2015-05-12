@@ -3,6 +3,9 @@ Title: 我使用的Tmux配置
 Tags: Tmux   
 Category: It   
 
+#### 将下面的配置放到 `~/.tmux.conf`即可
+本配置来自[github](https://github.com/tony/tmux-config)
+
 ```
 # https://github.com/seebi/tmux-colors-solarized/blob/master/tmuxcolors-256.conf
 set-option -g status-bg colour235 #base02
