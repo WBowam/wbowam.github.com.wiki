@@ -34,3 +34,19 @@ none            100M   32K  100M   1% /run/user
 
 #### Automatically Create Recursive Directory
 `mkdir -p exist/notexist`
+
+
+#### linux查找并列出十大文件
+```
+$ sudo du -sh /* | sort -nr | head
+954M    /usr
+684M    /lib
+656K    /run
+97M     /boot
+36K     /root
+23M     /home
+17G     /var
+16K     /lost+found
+13M     /sbin
+12M     /bin
+```
