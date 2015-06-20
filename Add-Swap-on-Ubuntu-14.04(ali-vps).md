@@ -53,6 +53,7 @@ ls -lh /swapfile
 
 ##### 2. 把上述文件作为SWAP
 2.1 为了SWAP_FILE的读写安全，设置文件权限为只有root能读写
+
 `sudo chmod 600 /swapfile`
 ```
 ls -lh /swapfile
@@ -90,6 +91,10 @@ Swap:         4095          0       4095
 在`/etc/sysctl.conf`末尾加入下一行
 ```
 vm.vfs_cache_pressure = 50
+```
+或为了不重启
+```
+sysctl vm.swappiness=10
 ```
 
 3.2 查看当前`swappiness`
