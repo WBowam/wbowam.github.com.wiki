@@ -16,3 +16,23 @@ for item in channels:
 channels = Channel.objects.all()
 channels.update(star_level=6)
 ```
+
+
+##### django model 中create_time and datetime的最佳方案
+之前用django datetime过程中各种揪心
+
+于是，决定用如下方案
+```
+import datetime
+
+class User(models.Model):
+    created     = models.DateTimeField(editable=False)
+    modified    = models.DateTimeField()
+
+    def save(self, *args, **kwargs):
+        ''' On save, update timestamps '''
+        if not self.id:
+            self.created = datetime.datetime.today()
+        self.modified = datetime.datetime.today()
+        return super(User, self).save(*args, **kwargs)
+```
