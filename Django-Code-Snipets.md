@@ -59,3 +59,9 @@ newfield = models.CharField(max_length=100) #new field
 
 ./manage.py migrate myapp
 ```
+
+```
+fields = model._meta.fields()
+blank = [f.blank for f in fields]
+model._meta.get_field('g').get_internal_type
+```
