@@ -34,3 +34,10 @@ $ git push origin v1.5
 $ git checkout -b version2 v2.0.0
 Switched to a new branch 'version2'
 ```
+
+#### show details of git commit
+```
+git log -p
+# 或
+git log -p commit1 commit2
+```
