@@ -41,3 +41,19 @@ git log -p
 # 或
 git log -p commit1 commit2
 ```
+
+#### delete remote/local branch
+```
+$ git push origin --delete <branchName>
+删除tag这么用：
+
+git push origin --delete tag <tagname>
+
+否则，可以使用这种语法，推送一个空分支到远程分支，其实就相当于删除远程分支：
+
+git push origin :<branchName>
+这是删除tag的方法，推送一个空tag到远程tag：
+
+git tag -d <tagname>
+git push origin :refs/tags/<tagname>
+```
