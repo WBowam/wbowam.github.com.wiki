@@ -65,3 +65,31 @@ fields = model._meta.fields()
 blank = [f.blank for f in fields]
 model._meta.get_field('g').get_internal_type
 ```
+
+### django admin short_description
+
+You have four possible values that can be used in list_display:
+
+A field of the model. For example:
+```
+class PersonAdmin(admin.ModelAdmin):
+    list_display = ('first_name', 'last_name')
+```
+A callable that accepts one parameter for the model instance. For example:
+```
+def upper_case_name(obj):
+    return ("%s %s" % (obj.first_name, obj.last_name)).upper()
+upper_case_name.short_description = 'Name'
+
+class PersonAdmin(admin.ModelAdmin):
+    list_display = (upper_case_name,)
+```
+A string representing an attribute on the ModelAdmin. This behaves same as the callable. For example:
+```
+class PersonAdmin(admin.ModelAdmin):
+    list_display = ('upper_case_name',)
+
+    def upper_case_name(self, obj):
+        return ("%s %s" % (obj.first_name, obj.last_name)).upper()
+    upper_case_name.short_description = 'Name'
+```
