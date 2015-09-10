@@ -10,6 +10,16 @@ Category: IT
 sudo docker build .
 ```  
 
+#### docker run
+```
+docker run -it tulpar008/blog /bin/bash
+```
+
+#### docker commit
+```
+docker commit -m "..." CONTAINER_ID tulpar008/blog:v2.1
+```
+
 #### stop or rm all running container
 ```
 docker stop $(docker ps -a -q)
