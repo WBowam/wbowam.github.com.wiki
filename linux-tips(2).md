@@ -11,3 +11,6 @@ Category: It
 ```sudo apt-get install gpm```
 ##### 使用
 ```serviece gpm start```
+
+##### link例子
+`sudo ln -s /home/ymj/workplace/khb-backend/khb_nginx.conf /etc/nginx/sites-enabled/`
