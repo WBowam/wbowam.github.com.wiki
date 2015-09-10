@@ -93,3 +93,8 @@ class PersonAdmin(admin.ModelAdmin):
         return ("%s %s" % (obj.first_name, obj.last_name)).upper()
     upper_case_name.short_description = 'Name'
 ```
+
+### 打出mysql语句
+```
+print queryset.query
+```
