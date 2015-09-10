@@ -50,3 +50,8 @@ $ sudo du -sh /* | sort -nr | head
 13M     /sbin
 12M     /bin
 ```
+
+#### shell 查看 `/` 内文件大小
+```
+du --max-depth=1 -h /| sort -n -r
+```
