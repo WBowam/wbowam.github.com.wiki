@@ -57,3 +57,12 @@ git push origin :<branchName>
 git tag -d <tagname>
 git push origin :refs/tags/<tagname>
 ```
+
+#### clear useless docker images
+```
+sudo docker rm $(sudo docker ps -aq)
+sudo docker rmi $(sudo docker images -aq)
+#或
+docker images --no-trunc| grep none | awk '{print $3}' | xargs -r docker rmi
+docker ps -a| grep Exit | awk '{print $1}' | xargs -r docker rm
+```
