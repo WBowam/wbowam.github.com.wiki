@@ -17,4 +17,4 @@ Category: IT
 后来daocloud搭建了自己的镜像服务`dao pull ubuntu`，补上了国内这个领域的空白。博主认为docker很有未来。
 
 ***
-###### 陆续发现中
+###### 陆续发现中....
