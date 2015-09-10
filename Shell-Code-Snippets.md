@@ -55,3 +55,8 @@ $ sudo du -sh /* | sort -nr | head
 ```
 du --max-depth=1 -h /| sort -n -r
 ```
+
+#### docker blog script
+```
+docker run -it -v /home/ymj/workplace/blog/content:/home/tulpar/blog_new/blog/content -v /home/ymj/workplace/blog/output:/home/tulpar/blog_new/blog/output tulpar008/blog:v2.0 /bin/sh -c 'cd /home/tulpar/blog_new/blog/;make html'
+```
