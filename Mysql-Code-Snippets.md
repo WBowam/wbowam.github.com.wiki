@@ -114,6 +114,11 @@ ALTER IGNORE TABLE channel_channelinfo ADD UNIQUE (generalize_code);
 # unique together
 ALTER IGNORE TABLE channel_channelinfo ADD UNIQUE (generalize_code, channel_name);
 ```
+###### django Model unique togethor
+```
+class Meta:
+    unique_together = ('field1', 'field2',)
+```
 
 
 #### mysql 备份与恢复
