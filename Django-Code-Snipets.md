@@ -98,3 +98,10 @@ class PersonAdmin(admin.ModelAdmin):
 ```
 print queryset.query
 ```
+
+### django unique tegother
+```
+class Meta:
+    unique_together = ('english_name', 'chinese_name', 'state',)
+    ordering = ['id', ]
+```
