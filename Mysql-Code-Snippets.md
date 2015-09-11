@@ -109,7 +109,10 @@ SET foreign_key_checks = 1;
 
 #### add unique key to an existing table existing column
 ```
+# unique 
 ALTER IGNORE TABLE channel_channelinfo ADD UNIQUE (generalize_code);
+# unique together
+ALTER IGNORE TABLE channel_channelinfo ADD UNIQUE (generalize_code, channel_name);
 ```
 
 
