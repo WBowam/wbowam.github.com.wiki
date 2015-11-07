@@ -31,3 +31,5 @@ $ sudo apt-get install nethogs
     * -p : [promiscious 模式](https://zh.wikipedia.org/wiki/%E6%B7%B7%E6%9D%82%E6%A8%A1%E5%BC%8F)
     * -t : trace模式 
     * -V : 版本
+
+![Nethogs demo](http://7j1yiq.com1.z0.glb.clouddn.com/nethogs.png)
