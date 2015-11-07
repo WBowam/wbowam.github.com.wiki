@@ -60,3 +60,13 @@ du --max-depth=1 -h /| sort -n -r
 ```
 docker run -it -v /home/ymj/workplace/blog/content:/home/tulpar/blog_new/blog/content -v /home/ymj/workplace/blog/output:/home/tulpar/blog_new/blog/output tulpar008/blog:v2.0 /bin/sh -c 'cd /home/tulpar/blog_new/blog/;make html'
 ```
+
+### ssh by public key |snipets
+1. add your public key into remote server's authorized_keys
+```
+cat .ssh/id_rsa.pub | ssh user@123.45.56.78 "cat >> ~/.ssh/authorized_keys"
+```
+2. scp yuor authorized_keys to remote server
+```
+scp ~/.ssh/authorized_keys root@47.8.137.2:~/.ssh/
+```
