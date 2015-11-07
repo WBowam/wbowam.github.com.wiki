@@ -134,3 +134,8 @@ CACHES = {
     },
 }
 ```
+
+### django email alias
+```
+send_mail('subject', 'message', 'Dont Reply <do_not_replay@domain.com>', ['youremail@example.com’])
+```
