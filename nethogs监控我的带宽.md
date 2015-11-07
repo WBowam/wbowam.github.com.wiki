@@ -25,6 +25,7 @@ $ sudo apt-get install nethogs
     
     $ sudo nethogs eth0 eth1  ## 可以监听多个接口
     ```
+###### 注意： 有用户说，我vps的带宽为什么一直是0kps，因为默认监听eth0，而vps 上eth0一般分配给内网了
 4. 参数说明
     * -d : 刷新间隔
     * -h : 帮助
