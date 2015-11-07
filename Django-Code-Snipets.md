@@ -105,3 +105,32 @@ class Meta:
     unique_together = ('english_name', 'chinese_name', 'state',)
     ordering = ['id', ]
 ```
+
+### django cache demo
+```
+from django.core.cache import cache
+## The basic interface is set(key, value, timeout) and get(key): 
+## set(key, value, timeout)
+## You can set TIMEOUT to None so that, by default, cache keys never expire
+cache.set('my_key', 'hello, world!')
+cache.set("experience_feedback_job", past_ids, 60) ## expire 60 in seconds
+past_ids = cache.get("experience_feedback_job", [])
+## settings.py
+CACHES = {
+    # act as memcache
+    'default': {
+        'BACKEND': 'redis_cache.cache.RedisCache',
+        'LOCATION': '127.0.0.1:6379:0',
+        'OPTIONS': {
+            'PASSWORD': '',  # Optional
+            'CLIENT_CLASS': 'redis_cache.client.DefaultClient',
+            'PARSER_CLASS': 'redis.connection.HiredisParser',
+            'CONNECTION_POOL_CLASS': 'redis.BlockingConnectionPool',
+            'CONNECTION_POOL_CLASS_KWARGS': {
+                'max_connections': 500,
+                'timeout': 10,
+            }
+        }
+    },
+}
+```
