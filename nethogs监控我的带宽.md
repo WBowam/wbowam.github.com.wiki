@@ -32,4 +32,4 @@ $ sudo apt-get install nethogs
     * -t : trace模式 
     * -V : 版本
 
-![Nethogs demo](http://7j1yiq.com1.z0.glb.clouddn.com/nethogs.png)
+![Nethogs demo](http://7j1yiq.com1.z0.glb.clouddn.com/nethogs-min.png)
