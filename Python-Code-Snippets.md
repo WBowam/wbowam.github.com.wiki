@@ -59,3 +59,13 @@ urllib.urlretrieve(audio_url, "name.mp3")
 decode的作用是将其他编码的字符串转换成unicode编码，如str1.decode('gb2312')，表示将gb2312编码的字符串str1转换成unicode编码。 
 
 encode的作用是将unicode编码转换成其他编码的字符串，如str2.encode('gb2312')，表示将unicode编码的字符串str2转换成gb2312编码。 
+
+#### python 中使用redis
+```
+import redis
+
+> cache = redis.Redis(‘127.0.0.1’, ‘6379’, 0)  ## 指定本地服务， 6379端口， 第一个数据库
+> cache.lpush(“my_key”, 999)  ## 往队列”my_key”里推进新值
+> cache.lrange(“my_key”)  ## 取出队列的值
+[‘999’, '23', '22', '21', '20', '19', '18', '17', '16', '15', '14', '13', '12', '11', '10', '9', '8', '7', '6', '5', '4', '3', '2', ‘1']
+```
