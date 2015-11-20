@@ -71,6 +71,8 @@ cat .ssh/id_rsa.pub | ssh user@123.45.56.78 "cat >> ~/.ssh/authorized_keys"
 scp ~/.ssh/authorized_keys root@47.8.137.2:~/.ssh/
 ```
 
+3. `~/.ssh/authorized_keys` must be writable only by you
+
 ### mkdir -p 
 ```
 mkdir -p blog/{posts,output,templates,static}/{test,yep}
