@@ -48,3 +48,36 @@ u.save()
 
 #### 使用方法（结合优酷）
 参考文章:[在edx中使用优酷视频服务](http://wwj718.github.io/edx-use-youku.html)
+
+
+### edx课程创建权限
+##### 启用课程创建权限
+```
+cd /edx/app/edxapp/edx-platform
+```
+更改 edx-platform/cms/envs/common.py 在FEATURES里添加'ENABLE_CREATOR_GROUP': True
+```
+cd /edx/app/edxapp/edx-platform
+# 更新数据库
+sudo -u www-data /edx/bin/python.edxapp ./manage.py cms syncdb --migrate --settings aws --migrate –noinput
+# 重启edxapp， birch版本有些不同，改为：sudo /edx/bin/supervisorctl  restart edxapp:  
+```
+##### 用户工作流
+如果将ENABLE_CREATOR_GROUP设置为true，一个新的Studio用户的工作流是这样的:
+
+用户创建新账号，他们在admin table中的状态是“未请求”.
+当用户进入到Studio面板中，他们将看到一条关于如何成为课程创建者的消息
+用户可以发送创建课程的请求，如此一来他们的状态变成"待决定"。
+如果他们的请求被通过，他们将收到一封通知邮件
+如果请求没通过，他们也将收到一封通知邮件
+课程创建者管理
+对应的管理地址是/admin/course_creators/coursecreator/
+
+##### 设置联系邮箱
+如否你做了以上设置，那么一般注册用户默认就没法创建课程，而他又确实想创建，他怎么请求你把他标记为is_staff？
+cd /edx/app/edxapp/edx-platform
+更改 edx-platform/cms/envs/common.py 在FEATURES里添加'STUDIO_REQUEST_EMAIL':YOUR_EMAIL_ADDRESS，这个邮箱将收到用户的请求
+
+##### 处理既有的课程创建者
+如果你希望给既有课程创建者授权，可通过这条指令./manage.py cms populate_creators(嗯，你首先当然得在edx-platform目录下)
+
