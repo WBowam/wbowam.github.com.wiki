@@ -61,3 +61,18 @@ TEMPLATE_DIRS = (
     os.path.join(PROJECT_ROOT, 'templates/'),
 )
 ```
+
+
+***
+
+###### 发现django 1.8之后 配置方法发生了改变
+```
+TEMPLATES = [
+    {
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',
+        'APP_DIRS': True,
+        'DIRS': ['templates'],
+
+    },
+]
+```
