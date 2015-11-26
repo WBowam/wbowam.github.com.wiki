@@ -81,3 +81,6 @@ cd /edx/app/edxapp/edx-platform
 ##### 处理既有的课程创建者
 如果你希望给既有课程创建者授权，可通过这条指令./manage.py cms populate_creators(嗯，你首先当然得在edx-platform目录下)
 
+
+### 学生权限控制
+[参考](http://edx.readthedocs.org/projects/open-edx-building-and-running-a-course/en/latest/cohorts/cohort_config.html#enable-cohorts)
