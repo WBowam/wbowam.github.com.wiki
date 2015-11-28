@@ -40,8 +40,17 @@ sudo ansible-playbook -c local ./edx_sandbox.yml -i "localhost," -e 'edx_platfor
 重启服务
 ```
 /edx/bin/supervisorctl restart edxapp:
-#或者
+```
+
+### 常用命令 总结
+```
+## 重启所有的服务
 sudo /edx/bin/supervisorctl restart all
+## 重启 edx 系统
+/edx/bin/supervisorctl restart edxapp:
+## 删除课程
+sudo -u www-data /edx/bin/python.edxapp ./manage.py cms --settings=aws delete_course course-v1:Organization+CourseNumber+CourseRun commit
+## 
 ```
 
 ### 添加superuser  
