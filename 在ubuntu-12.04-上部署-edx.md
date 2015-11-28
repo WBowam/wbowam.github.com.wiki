@@ -4,7 +4,7 @@
 
 ###### 4核CPU 16G内存
 
-### 部署
+### 部署 方法一
 ```
 export OPENEDX_RELEASE=named-release/cypress
 wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
@@ -16,6 +16,24 @@ wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/i
 
 继续跑上述脚本....
 
+### 部署 方法二
+```
+sudo apt-get update -y
+sudo apt-get upgrade -y
+sudo reboot
+sudo apt-get install -y build-essential software-properties-common python-software-properties curl git-core libxml2-dev libxslt1-dev libfreetype6-dev python-pip python-apt python-dev libxmlsec1-dev swig
+sudo pip install --upgrade pip
+sudo pip install --upgrade virtualenv
+cd /var/tmp
+git clone https://github.com/edx/configuration
+cd /var/tmp/configuration
+git checkout named-release/cypress
+sed -i "/COMMON_SSH_PASSWORD_AUTH/c COMMON_SSH_PASSWORD_AUTH: \"yes\"" playbooks/roles/common/defaults/main.yml
+sudo pip install -r requirements.txt
+
+cd /var/tmp/configuration/playbooks
+sudo ansible-playbook -c local ./edx_sandbox.yml -i "localhost," -e 'edx_platform_version=named-release/cypress certs_version=named-release/cypress forum_version=named-release/cypress xqueue_version=named-release/cypress'
+```
 ### 配置site_name
 将`lms.env.json`和`cms.env.json`中的`SITE_NAME`配置成你自己的域名
 
