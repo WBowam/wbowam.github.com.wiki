@@ -40,6 +40,8 @@ sudo ansible-playbook -c local ./edx_sandbox.yml -i "localhost," -e 'edx_platfor
 重启服务
 ```
 /edx/bin/supervisorctl restart edxapp:
+#或者
+sudo /edx/bin/supervisorctl restart all
 ```
 
 ### 添加superuser  
