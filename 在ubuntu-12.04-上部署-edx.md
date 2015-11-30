@@ -126,3 +126,12 @@ cd /edx/app/edxapp/edx-platform
 ### 资料
 [教师手册](http://docs.edustack.org/Building_and_Running_an_edX_Course/)
 [学生手册](http://docs.edustack.org/edX_Guide_for_Students/)
+
+### 删除用户
+```
+sudo -u www-data /edx/bin/python.edxapp ./manage.py cms --settings=devstack shell
+from django.contrib.auth.models import User
+u = User.objects.get(email="duzhang@shunshunliuxue.com")
+[obj.delete() for obj in u.preferences.all()]
+u.delete()
+```
