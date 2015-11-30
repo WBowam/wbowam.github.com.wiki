@@ -34,6 +34,7 @@ sudo pip install -r requirements.txt
 cd /var/tmp/configuration/playbooks
 sudo ansible-playbook -c local ./edx_sandbox.yml -i "localhost," -e 'edx_platform_version=named-release/cypress certs_version=named-release/cypress forum_version=named-release/cypress xqueue_version=named-release/cypress'
 ```
+
 ### 配置site_name
 将`lms.env.json`和`cms.env.json`中的`SITE_NAME`配置成你自己的域名
 
@@ -41,6 +42,14 @@ sudo ansible-playbook -c local ./edx_sandbox.yml -i "localhost," -e 'edx_platfor
 ```
 /edx/bin/supervisorctl restart edxapp:
 ```
+### 配置platform_name
+将`lms.env.json`和`cms.env.json`中的`SITE_NAME`配置成你自己的域名
+
+重启服务
+```
+/edx/bin/supervisorctl restart edxapp:
+```
+
 
 ### 常用命令 总结
 ```
