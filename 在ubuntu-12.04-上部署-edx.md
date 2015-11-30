@@ -113,3 +113,7 @@ cd /edx/app/edxapp/edx-platform
 
 ### 学生权限控制
 [参考](http://edx.readthedocs.org/projects/open-edx-building-and-running-a-course/en/latest/cohorts/cohort_config.html#enable-cohorts)
+
+### 资料
+[教师手册](http://docs.edustack.org/Building_and_Running_an_edX_Course/)
+[学生手册](http://docs.edustack.org/edX_Guide_for_Students/)
