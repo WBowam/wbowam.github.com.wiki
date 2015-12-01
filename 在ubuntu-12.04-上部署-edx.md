@@ -60,6 +60,9 @@ sudo /edx/bin/supervisorctl restart all
 ## 删除课程
 sudo -u www-data /edx/bin/python.edxapp ./manage.py cms --settings=aws delete_course course-v1:Organization+CourseNumber+CourseRun commit
 
+### 如果上述命令删除不了课程，用devstack模式
+sudo -u www-data /edx/bin/python.edxapp ./manage.py cms --settings=devstack delete_course course-v1:Organization+CourseNumber+CourseRun commit
+
 ### 删除用户
 sudo -u www-data /edx/bin/python.edxapp ./manage.py cms --settings=devstack shell
 from django.contrib.auth.models import User
