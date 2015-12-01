@@ -136,3 +136,13 @@ cd /edx/app/edxapp/edx-platform
 ### 资料
 [教师手册](http://docs.edustack.org/Building_and_Running_an_edX_Course/)
 [学生手册](http://docs.edustack.org/edX_Guide_for_Students/)
+
+
+### html xblock中加入pdf
+```
+<p><object data="/static/同意书.pdf" type="application/pdf" width="100%" height="500" internalinstanceid="819">
+<p>It appears you don't have a PDF plugin for this browser.
+  You can <a href="/static/同意书.pdf">click here to
+  download the PDF file.</a></p>
+</object></p>
+```
