@@ -66,3 +66,6 @@ sudo docker rmi $(sudo docker images -aq)
 docker images --no-trunc| grep none | awk '{print $3}' | xargs -r docker rmi
 docker ps -a| grep Exit | awk '{print $1}' | xargs -r docker rm
 ```
+
+#### git commit --amend
+一次性提交
