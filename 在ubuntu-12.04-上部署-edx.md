@@ -73,6 +73,8 @@ u.delete()
 ## see what services is running
 sudo /edx/bin/supervisorctl status
 
+## create a new user
+sudo -u www-data /edx/bin/python.edxapp ./manage.py lms --settings aws create_user -e user@example.com
 ```
 
 ### 添加superuser  
