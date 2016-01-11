@@ -182,6 +182,19 @@ mysqldump -uusername -ppassword databasename | mysql –host=*.*.*.* -C database
 
 General_log记录数据库的任何操作，查看general_log 的状态和位置可以用命令show variables like "general_log%"  ,开启general_log可以用命令set global general_log=on
 
+
+15. 去掉行里的后缀
+```
+update common_schoolbase set badge=
+left(badge, locate(".",badge)-1);
+```
+
+16. 只取行里的部分字段
+```
+update common_schoolbase set badge=
+substring(badge,7);
+```
+
 二、增量备份
 小量的数据库可以每天进行完整备份，因为这也用不了多少时间，但当数据库很大时，就不太可能每天进行一次完整备份了，这时候就可以使用增量备份。增量备份的原理就是使用了mysql的binlog志。
 
