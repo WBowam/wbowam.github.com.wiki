@@ -3,6 +3,10 @@ Title:Django中使用mysql数据库
 Tags:Django,Mysql  
 Category:It  
 
+### 保证python环境
+```
+sudo apt-get install python-dev
+```
 ### 安装Mysql
 ```
 sudo apt-get install mysql-server
